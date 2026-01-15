@@ -60,7 +60,7 @@ export function Hero() {
               View Projects
             </a>
             <a
-              href="/Harsh_Mishra_Resume.pdf"
+              href="/Resume_2026N.pdf"
               className="inline-flex items-center justify-center rounded-md bg-secondary text-secondary-foreground px-4 py-2 text-sm hover:opacity-90 transition-colors"
             >
               Download Resume

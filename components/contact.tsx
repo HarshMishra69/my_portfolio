@@ -63,7 +63,7 @@ export function Contact() {
         <h3 className="font-medium">Resume & Certifications</h3>
         <ul className="list-disc pl-5 text-sm space-y-1">
           <li>
-            <a className="underline underline-offset-4" href="/Harsh_Mishra_Resume.pdf" download>
+            <a className="underline underline-offset-4" href="public/Resume_2026N.pdf" download>
               Resume (PDF)
             </a>
           </li>

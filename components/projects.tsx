@@ -28,6 +28,13 @@ const PROJECTS: Project[] = [
     links: [{ label: "GitHub", href: "https://github.com/HarshMishra69" }],
   },
   {
+    title: "EV ChargeMap – EV Charging Station Tracker",
+    description:
+      "A smart EV Charging Station Tracking System built using Flask, MySQL, Leaflet, and AI-based Demand Prediction.",
+    stack: ["Python, MySQL, Pandas, Scikit-learn, Flask, HTML, CSS, JavaScript, Leaflet, GitHub,Railway"],
+    links: [{ label: "GitHub", href: "https://github.com/HarshMishra69/EV-ChargeMap" }],
+  },
+  {
     title: "JourneyBook",
     description:
       "Travel diary that enriches entries with real-time weather to help travelers plan and relive adventures.",
